@@ -1,5 +1,9 @@
 # Hop & Seek changelog
 
+## Unreleased
+
+- Fix: with only one tracking skill, the "is on again" line no longer prints in your chat when "Tell me in chat when it switches" is off.
+
 ## 1.3.0 (2026-11-20)
 
 - **Radar**: your minimap as a large radar in the middle of your screen, around your character, with north, east, south and west at its edge. It shows the game's own herbs and ore as dots without the land, so you see them where you look instead of in the corner. Where the game cannot hide the land, the whole minimap is see-through. It turns with you, clicks go through it into the world, and it fades during a fight. Turn it on and off with the radar button in the gathering window or the Gathered tab, `/hop radar` or a key (Esc > Options > Keybindings > AddOns > Hop & Seek). Your minimap goes back exactly as it was.
