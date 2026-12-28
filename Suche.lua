@@ -213,7 +213,7 @@ function SU:Einschalten(id, quelle)
   if db.ton and PlaySound and SOUNDKIT then
     pcall(PlaySound, SOUNDKIT.IG_MAINMENU_OPTION_CHECKBOX_ON or 856)
   end
-  ns.melde(string.format(L.MSG_KEPT_ON, SU.Name(id)))
+  if db.chat then ns.melde(string.format(L.MSG_KEPT_ON, SU.Name(id))) end
   if C_Timer and C_Timer.After then
     C_Timer.After(0.25, function()
       SU:Lesen()
